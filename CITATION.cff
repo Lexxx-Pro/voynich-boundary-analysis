@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Voynich Manuscript: Cross-Word Boundary Constraints, Intra-Paragraph Line-Reset Dynamics, Cardless Stateful Naibbe, and Singulion Verification"
+message: "If you use these scripts, controls, or empirical measurements in your research, please cite this repository."
+type: software
+authors:
+  - alias: "Lexxx-Pro"
+repository-code: "https://github.com/Lexxx-Pro/voynich-boundary-analysis"
+url: "https://github.com/Lexxx-Pro/voynich-boundary-analysis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - voynich-manuscript
+  - cryptanalysis
+  - computational-linguistics
+  - naibbe-cipher
+  - codicology
+  - singulion
+  - mutual-information
+abstract: >-
+  Reproducible statistical and codicological tests on the Voynich Manuscript
+  (ZL3b-n and RF1b-e transliterations): sample-size calibration of Parisel's
+  cross-boundary MI signature (arXiv:2604.19762), hapax-bigram survival and
+  ablation against local self-citation, progressive (Left-to-Right) qokX/okX/kX
+  prefix switching, low-rank Correspondence Analysis (PR = 2.00-2.34),
+  strict intra-paragraph line-wrap reset (+P0), robustness to ZL3b uncertain
+  spaces, a cardless Table-Chained / Line-Reset Stateful modification of
+  Greshko's Naibbe cipher, and within-quire verification of Layfield & Davis's
+  Singulion hypothesis (Digital Medievalist, 2026).

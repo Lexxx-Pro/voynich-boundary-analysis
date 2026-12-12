@@ -1,0 +1,20 @@
+{
+  "title": "Voynich Manuscript: Cross-Word Boundary Constraints, Intra-Paragraph Line-Reset Dynamics, Cardless Stateful Naibbe, and Singulion Verification",
+  "upload_type": "software",
+  "description": "Reproducible quantitative analysis of the Voynich Manuscript (Beinecke MS 408) on ZL3b-n and RF1b-e transliterations: sample-size analysis of Parisel's Sig3 MI (arXiv:2604.19762), hapax-bigram boundary MI decomposition, progressive qokX/okX/kX prefix switching, low-rank state structure (PR = 2.00-2.34), strict intra-paragraph line-wrap reset (+P0), robustness to ZL3b uncertain spaces, cardless Table-Chained / Line-Reset Stateful Naibbe cipher, and homogeneous-quire verification of Layfield & Davis's Singulion structure (Digital Medievalist, 2026).",
+  "creators": [
+    {
+      "name": "Lexxx-Pro"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Voynich Manuscript",
+    "Cryptanalysis",
+    "Computational Linguistics",
+    "Naibbe Cipher",
+    "Codicology",
+    "Singulion",
+    "Mutual Information"
+  ]
+}
