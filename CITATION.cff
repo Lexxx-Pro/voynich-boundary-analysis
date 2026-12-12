@@ -6,6 +6,14 @@ authors:
   - alias: "Lexxx-Pro"
 repository-code: "https://github.com/Lexxx-Pro/voynich-boundary-analysis"
 url: "https://github.com/Lexxx-Pro/voynich-boundary-analysis"
+doi: "10.5281/zenodo.25113612"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25113611"
+    description: "Concept DOI (represents all versions; always resolves to latest release)"
+  - type: doi
+    value: "10.5281/zenodo.25113612"
+    description: "Version DOI for v1.0.0"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"

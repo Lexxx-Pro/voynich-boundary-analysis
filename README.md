@@ -1,5 +1,8 @@
 # Voynich Manuscript — Cross-Word Boundary Constraints, Line-Reset Dynamics, Stateful Naibbe, and Singulion Verification
 
+[![DOI](https://zenodo.org/badge/github/1493537772.svg)](https://doi.org/10.5281/zenodo.25113611)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Reproducible quantitative analyses of the **Voynich Manuscript** (Beinecke MS 408) using the `ZL3b-n` (Zandbergen & Landini, v3b, 13.05.2025) and `RF1b-e` transliterations, benchmarked against natural languages (Latin, 14th-century Italian, Welsh, Sanskrit), re-spacing generators, and **Michael Greshko's Naibbe cipher** (*Cryptologia*, 2025/2026).
 
 > **No decipherment or natural-language translation is claimed here.** Every result below is purely distributional, reproducible from scratch via the scripts in `scripts/`, and paired with explicit null models and negative controls.
@@ -101,6 +104,13 @@ Raw reference outputs from our runs are saved in `results/` for byte-level/metri
 ```
 
 ---
+
+## Citation
+
+* **All versions (Concept DOI):** [`10.5281/zenodo.25113611`](https://doi.org/10.5281/zenodo.25113611)
+* **Release `v1.0.0` (Version DOI):** [`10.5281/zenodo.25113612`](https://doi.org/10.5281/zenodo.25113612)
+
+Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff).
 
 ## AI Assistance Disclosure
 Analysis code and documentation were developed with the assistance of AI coding models (Claude and Gemini). All statistical claims, null models, and numerical outputs were independently verified by executing the scripts in `scripts/` against the original transliterations and reference corpora.

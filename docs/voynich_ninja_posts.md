@@ -44,7 +44,7 @@
 - **Line-wrap reset *strictly inside paragraphs* (`+P0`):** Separating true intra-paragraph line wraps (line $L$ without `<$>` $\to$ line $L+1$ marked `+`/`=` without `<%>`, `@`, `*`) from paragraph breaks makes the collapse even sharper: in Currier B ($n=1981$), intra-paragraph wrap `NET-MI` drops by **144×** (`+0.2445 → +0.0017`; Balneo Q13 `y→q = 0.96×`, Stars Q20 `y→q = 0.98×`), and in Currier A ($n=1299$) it hits **`-0.0025`** (`y→q = 1.00×` vs `1.75×` inside lines). Three distinct positional regimes emerge: paragraph-initial (`82–84%` gallows `{p,t,f,k}`), `+P0` line-initial (`y-` `6.1×`, `d-` `3.8×`, `c-` `0.19×`, `a-` `0.09×`, `k-` `0.07×`), and `+P0` line-final (`-m` `37.3×` vs line-medial, even higher than paragraph-final `8.2%`; `-g` `45.0×`). This definitively rules out unconstrained continuous sandhi over running prose.
 - **Robustness to ZL3b uncertain spaces (`,`):** Joining all `,` uncertain spaces (`7.1%` of B tokens, `7.5%` of A) drops `Glue%` from `7.95%` to `5.44%` (keeping `ratio = 2.16×`), leaves `HAPAX` (`+0.142`) and the `qokX/okX/kX` switch intact, *increases* `Cross/Intra` (`2.92× → 3.29×`) and Sig1 `ES` (`60.1% → 67.3%`), and tightens effective rank `PR` to exactly **`2.00`**. Adding line-reset + paleographic splits to Stateful Naibbe matches **10 of 12** benchmarks (`h2=2.06`, `E→S=+0.260`, `HAPAX=+0.243`, `PR=2.18`, `WrapNET=+0.0024`, `Glue=2.20% (1.59×)`), limited mainly by the `~50–52%` Sig1 ES ceiling of Greshko's original tables.
 
-*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis.*
+*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis (Zenodo DOI: https://doi.org/10.5281/zenodo.25113611).*
 
 ---
 
@@ -63,7 +63,7 @@ With a global shuffle across the manuscript, repeated labels ($\ge 5$ glyphs) ap
 
 **4. Balneo section is genuinely the most predictable within a single hand:** Hand 2, Currier B, equal 1600-word samples: Balneo $h_2 = 1.77$ (`net_char = +0.310`), Herbal $h_2 = 2.08$ (`+0.219`), Text-only $h_2 = 2.00$ (`+0.220`).
 
-*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis.*
+*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis (Zenodo DOI: https://doi.org/10.5281/zenodo.25113611).*
 
 ---
 
@@ -80,4 +80,4 @@ If bifolium cohesion were merely a side-of-parchment / single-sitting artifact, 
 
 **Caveat on inter-bifolium reordering:** Exhaustive evaluation of all $5! = 120$ bifolium orderings (via `L2v→L1r` TF-IDF transitions) in Q13 and Q20 shows **no uniquely sharp global optimum** (top 3 orderings in Q13 are practically tied at `0.5032 / 0.5032 / 0.5020`, $z \approx +2.27$; Q20 top-1 $z = +2.80$, expected for the max of 120 permutations). Intra-bifolium singulion reading order is statistically robust; inter-bifolium re-sequencing from bag-of-words similarity alone is underdetermined.
 
-*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis.*
+*Disclosure: the analysis code was written with the help of an AI assistant. I verified the numbers and take full responsibility for them. Code: https://github.com/Lexxx-Pro/voynich-boundary-analysis (Zenodo DOI: https://doi.org/10.5281/zenodo.25113611).*
