@@ -1,0 +1,1603 @@
+{
+  "source": "ZL3b-n.txt (Zandbergen & Landini, v3b, 13.05.2025) + Layfield & Davis (Digital Medievalist, July 2026, doi:10.4000/16k0a)",
+  "note": "Внутри каждого бифолио порядок Singulion идёт как L1r -> L1v -> L2r -> L2v вместо вложенного переплётного порядка. Глобальный порядок самих бифолио между собой остаётся предметом дискуссии.",
+  "missing_folios": [
+    "f12 (Q2)",
+    "f59-f64 (Q8)",
+    "f74 (Q12/13)",
+    "f91-f92 (Q16)",
+    "f97-f98 (Q18)",
+    "f109-f110 (Q20)"
+  ],
+  "total_pages": 227,
+  "bound_order": [
+    "f1r",
+    "f1v",
+    "f2r",
+    "f2v",
+    "f3r",
+    "f3v",
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v",
+    "f6r",
+    "f6v",
+    "f7r",
+    "f7v",
+    "f8r",
+    "f8v",
+    "f9r",
+    "f9v",
+    "f10r",
+    "f10v",
+    "f11r",
+    "f11v",
+    "f13r",
+    "f13v",
+    "f14r",
+    "f14v",
+    "f15r",
+    "f15v",
+    "f16r",
+    "f16v",
+    "f17r",
+    "f17v",
+    "f18r",
+    "f18v",
+    "f19r",
+    "f19v",
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v",
+    "f22r",
+    "f22v",
+    "f23r",
+    "f23v",
+    "f24r",
+    "f24v",
+    "f25r",
+    "f25v",
+    "f26r",
+    "f26v",
+    "f27r",
+    "f27v",
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v",
+    "f30r",
+    "f30v",
+    "f31r",
+    "f31v",
+    "f32r",
+    "f32v",
+    "f33r",
+    "f33v",
+    "f34r",
+    "f34v",
+    "f35r",
+    "f35v",
+    "f36r",
+    "f36v",
+    "f37r",
+    "f37v",
+    "f38r",
+    "f38v",
+    "f39r",
+    "f39v",
+    "f40r",
+    "f40v",
+    "f41r",
+    "f41v",
+    "f42r",
+    "f42v",
+    "f43r",
+    "f43v",
+    "f44r",
+    "f44v",
+    "f45r",
+    "f45v",
+    "f46r",
+    "f46v",
+    "f47r",
+    "f47v",
+    "f48r",
+    "f48v",
+    "f49r",
+    "f49v",
+    "f50r",
+    "f50v",
+    "f51r",
+    "f51v",
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v",
+    "f54r",
+    "f54v",
+    "f55r",
+    "f55v",
+    "f56r",
+    "f56v",
+    "f57r",
+    "f57v",
+    "f58r",
+    "f58v",
+    "f65r",
+    "f65v",
+    "f66r",
+    "f66v",
+    "f67r1",
+    "f67r2",
+    "f67v2",
+    "f67v1",
+    "f68r1",
+    "f68r2",
+    "f68r3",
+    "f68v3",
+    "f68v2",
+    "f68v1",
+    "f69r",
+    "f69v",
+    "f70r1",
+    "f70r2",
+    "f70v2",
+    "f70v1",
+    "f71r",
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3",
+    "f72v3",
+    "f72v2",
+    "f72v1",
+    "f73r",
+    "f73v",
+    "f75r",
+    "f75v",
+    "f76r",
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f81v",
+    "f82r",
+    "f82v",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v",
+    "f85r1",
+    "f85r2",
+    "fRos",
+    "f86v4",
+    "f86v6",
+    "f86v5",
+    "f86v3",
+    "f87r",
+    "f87v",
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1",
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1",
+    "f93r",
+    "f93v",
+    "f94r",
+    "f94v",
+    "f95r1",
+    "f95r2",
+    "f95v2",
+    "f95v1",
+    "f96r",
+    "f96v",
+    "f99r",
+    "f99v",
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v",
+    "f102r1",
+    "f102r2",
+    "f102v2",
+    "f102v1",
+    "f103r",
+    "f103v",
+    "f104r",
+    "f104v",
+    "f105r",
+    "f105v",
+    "f106r",
+    "f106v",
+    "f107r",
+    "f107v",
+    "f108r",
+    "f108v",
+    "f111r",
+    "f111v",
+    "f112r",
+    "f112v",
+    "f113r",
+    "f113v",
+    "f114r",
+    "f114v",
+    "f115r",
+    "f115v",
+    "f116r",
+    "f116v"
+  ],
+  "singulion_order_within_quires": [
+    "f1r",
+    "f1v",
+    "f8r",
+    "f8v",
+    "f2r",
+    "f2v",
+    "f7r",
+    "f7v",
+    "f3r",
+    "f3v",
+    "f6r",
+    "f6v",
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v",
+    "f9r",
+    "f9v",
+    "f16r",
+    "f16v",
+    "f10r",
+    "f10v",
+    "f15r",
+    "f15v",
+    "f11r",
+    "f11v",
+    "f14r",
+    "f14v",
+    "f13r",
+    "f13v",
+    "f17r",
+    "f17v",
+    "f24r",
+    "f24v",
+    "f18r",
+    "f18v",
+    "f23r",
+    "f23v",
+    "f19r",
+    "f19v",
+    "f22r",
+    "f22v",
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v",
+    "f25r",
+    "f25v",
+    "f32r",
+    "f32v",
+    "f26r",
+    "f26v",
+    "f31r",
+    "f31v",
+    "f27r",
+    "f27v",
+    "f30r",
+    "f30v",
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v",
+    "f33r",
+    "f33v",
+    "f40r",
+    "f40v",
+    "f34r",
+    "f34v",
+    "f39r",
+    "f39v",
+    "f35r",
+    "f35v",
+    "f38r",
+    "f38v",
+    "f36r",
+    "f36v",
+    "f37r",
+    "f37v",
+    "f41r",
+    "f41v",
+    "f48r",
+    "f48v",
+    "f42r",
+    "f42v",
+    "f47r",
+    "f47v",
+    "f43r",
+    "f43v",
+    "f46r",
+    "f46v",
+    "f44r",
+    "f44v",
+    "f45r",
+    "f45v",
+    "f49r",
+    "f49v",
+    "f56r",
+    "f56v",
+    "f50r",
+    "f50v",
+    "f55r",
+    "f55v",
+    "f51r",
+    "f51v",
+    "f54r",
+    "f54v",
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v",
+    "f57r",
+    "f57v",
+    "f66r",
+    "f66v",
+    "f58r",
+    "f58v",
+    "f65r",
+    "f65v",
+    "f67r1",
+    "f67r2",
+    "f67v2",
+    "f67v1",
+    "f68r1",
+    "f68r2",
+    "f68r3",
+    "f68v3",
+    "f68v2",
+    "f68v1",
+    "f69r",
+    "f69v",
+    "f70r1",
+    "f70r2",
+    "f70v2",
+    "f70v1",
+    "f71r",
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3",
+    "f72v3",
+    "f72v2",
+    "f72v1",
+    "f73r",
+    "f73v",
+    "f75r",
+    "f75v",
+    "f84r",
+    "f84v",
+    "f76r",
+    "f76v",
+    "f83r",
+    "f83v",
+    "f77r",
+    "f77v",
+    "f82r",
+    "f82v",
+    "f78r",
+    "f78v",
+    "f81r",
+    "f81v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f85r1",
+    "f85r2",
+    "fRos",
+    "f86v4",
+    "f86v6",
+    "f86v5",
+    "f86v3",
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1",
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1",
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v",
+    "f94r",
+    "f94v",
+    "f95r1",
+    "f95r2",
+    "f95v2",
+    "f95v1",
+    "f99r",
+    "f99v",
+    "f102r1",
+    "f102r2",
+    "f102v2",
+    "f102v1",
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v",
+    "f103r",
+    "f103v",
+    "f116r",
+    "f116v",
+    "f104r",
+    "f104v",
+    "f115r",
+    "f115v",
+    "f105r",
+    "f105v",
+    "f114r",
+    "f114v",
+    "f106r",
+    "f106v",
+    "f113r",
+    "f113v",
+    "f107r",
+    "f107v",
+    "f112r",
+    "f112v",
+    "f108r",
+    "f108v",
+    "f111r",
+    "f111v"
+  ],
+  "quires": [
+    {
+      "quire_code": "A",
+      "quire_num": 1,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f1r",
+            "f1v",
+            "f8r",
+            "f8v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H",
+            "T"
+          ],
+          "words": 512
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f2r",
+            "f2v",
+            "f7r",
+            "f7v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 268
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f3r",
+            "f3v",
+            "f6r",
+            "f6v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 387
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f4r",
+            "f4v",
+            "f5r",
+            "f5v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 238
+        }
+      ]
+    },
+    {
+      "quire_code": "B",
+      "quire_num": 2,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f9r",
+            "f9v",
+            "f16r",
+            "f16v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 305
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f10r",
+            "f10v",
+            "f15r",
+            "f15v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 288
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f11r",
+            "f11v",
+            "f14r",
+            "f14v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 238
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f13r",
+            "f13v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 134
+        }
+      ]
+    },
+    {
+      "quire_code": "C",
+      "quire_num": 3,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f17r",
+            "f17v",
+            "f24r",
+            "f24v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 400
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f18r",
+            "f18v",
+            "f23r",
+            "f23v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 335
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f19r",
+            "f19v",
+            "f22r",
+            "f22v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 324
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f20r",
+            "f20v",
+            "f21r",
+            "f21v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 333
+        }
+      ]
+    },
+    {
+      "quire_code": "D",
+      "quire_num": 4,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f25r",
+            "f25v",
+            "f32r",
+            "f32v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 251
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f26r",
+            "f26v",
+            "f31r",
+            "f31v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 374
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f27r",
+            "f27v",
+            "f30r",
+            "f30v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 294
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f28r",
+            "f28v",
+            "f29r",
+            "f29v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 255
+        }
+      ]
+    },
+    {
+      "quire_code": "E",
+      "quire_num": 5,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f33r",
+            "f33v",
+            "f40r",
+            "f40v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 356
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f34r",
+            "f34v",
+            "f39r",
+            "f39v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 535
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f35r",
+            "f35v",
+            "f38r",
+            "f38v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 278
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f36r",
+            "f36v",
+            "f37r",
+            "f37v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 287
+        }
+      ]
+    },
+    {
+      "quire_code": "F",
+      "quire_num": 6,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f41r",
+            "f41v",
+            "f48r",
+            "f48v"
+          ],
+          "hands": [
+            "5"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 349
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f42r",
+            "f42v",
+            "f47r",
+            "f47v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 380
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f43r",
+            "f43v",
+            "f46r",
+            "f46v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 571
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f44r",
+            "f44v",
+            "f45r",
+            "f45v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 333
+        }
+      ]
+    },
+    {
+      "quire_code": "G",
+      "quire_num": 7,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f49r",
+            "f49v",
+            "f56r",
+            "f56v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 318
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f50r",
+            "f50v",
+            "f55r",
+            "f55v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 403
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f51r",
+            "f51v",
+            "f54r",
+            "f54v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 352
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f52r",
+            "f52v",
+            "f53r",
+            "f53v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 269
+        }
+      ]
+    },
+    {
+      "quire_code": "H",
+      "quire_num": 8,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f57r",
+            "f57v",
+            "f66r",
+            "f66v"
+          ],
+          "hands": [
+            "1",
+            "5"
+          ],
+          "langs": [
+            "?",
+            "B"
+          ],
+          "illus": [
+            "C",
+            "H",
+            "T"
+          ],
+          "words": 716
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f58r",
+            "f58v",
+            "f65r",
+            "f65v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "?",
+            "A"
+          ],
+          "illus": [
+            "H",
+            "S"
+          ],
+          "words": 793
+        }
+      ]
+    },
+    {
+      "quire_code": "I",
+      "quire_num": 9,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f67r1",
+            "f67r2",
+            "f67v2",
+            "f67v1",
+            "f68r1",
+            "f68r2",
+            "f68r3",
+            "f68v3",
+            "f68v2",
+            "f68v1"
+          ],
+          "hands": [
+            "4"
+          ],
+          "langs": [
+            "?"
+          ],
+          "illus": [
+            "A",
+            "C"
+          ],
+          "words": 1091
+        }
+      ]
+    },
+    {
+      "quire_code": "J",
+      "quire_num": 10,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f69r",
+            "f69v",
+            "f70r1",
+            "f70r2",
+            "f70v2",
+            "f70v1"
+          ],
+          "hands": [
+            "4"
+          ],
+          "langs": [
+            "?"
+          ],
+          "illus": [
+            "C",
+            "Z"
+          ],
+          "words": 866
+        }
+      ]
+    },
+    {
+      "quire_code": "K",
+      "quire_num": 11,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f71r",
+            "f71v",
+            "f72r1",
+            "f72r2",
+            "f72r3",
+            "f72v3",
+            "f72v2",
+            "f72v1"
+          ],
+          "hands": [
+            "4"
+          ],
+          "langs": [
+            "?"
+          ],
+          "illus": [
+            "Z"
+          ],
+          "words": 885
+        }
+      ]
+    },
+    {
+      "quire_code": "L",
+      "quire_num": 12,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f73r",
+            "f73v"
+          ],
+          "hands": [
+            "4"
+          ],
+          "langs": [
+            "?"
+          ],
+          "illus": [
+            "Z"
+          ],
+          "words": 193
+        }
+      ]
+    },
+    {
+      "quire_code": "M",
+      "quire_num": 13,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f75r",
+            "f75v",
+            "f84r",
+            "f84v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "B"
+          ],
+          "words": 1430
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f76r",
+            "f76v",
+            "f83r",
+            "f83v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "B",
+            "T"
+          ],
+          "words": 1452
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f77r",
+            "f77v",
+            "f82r",
+            "f82v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "B"
+          ],
+          "words": 1254
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f78r",
+            "f78v",
+            "f81r",
+            "f81v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "B"
+          ],
+          "words": 1046
+        },
+        {
+          "bifolium": "5",
+          "pages_singulion_order": [
+            "f79r",
+            "f79v",
+            "f80r",
+            "f80v"
+          ],
+          "hands": [
+            "2"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "B"
+          ],
+          "words": 1551
+        }
+      ]
+    },
+    {
+      "quire_code": "N",
+      "quire_num": 14,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f85r1",
+            "f85r2",
+            "fRos",
+            "f86v4",
+            "f86v6",
+            "f86v5",
+            "f86v3"
+          ],
+          "hands": [
+            "2",
+            "4"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "C",
+            "T"
+          ],
+          "words": 2359
+        }
+      ]
+    },
+    {
+      "quire_code": "O",
+      "quire_num": 15,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f87r",
+            "f87v",
+            "f90r1",
+            "f90r2",
+            "f90v2",
+            "f90v1"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 424
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f88r",
+            "f88v",
+            "f89r1",
+            "f89r2",
+            "f89v2",
+            "f89v1"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "P"
+          ],
+          "words": 996
+        }
+      ]
+    },
+    {
+      "quire_code": "Q",
+      "quire_num": 17,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f93r",
+            "f93v",
+            "f96r",
+            "f96v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 345
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f94r",
+            "f94v",
+            "f95r1",
+            "f95r2",
+            "f95v2",
+            "f95v1"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "H"
+          ],
+          "words": 517
+        }
+      ]
+    },
+    {
+      "quire_code": "S",
+      "quire_num": 19,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f99r",
+            "f99v",
+            "f102r1",
+            "f102r2",
+            "f102v2",
+            "f102v1"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "P"
+          ],
+          "words": 909
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f100r",
+            "f100v",
+            "f101r",
+            "f101v"
+          ],
+          "hands": [
+            "1"
+          ],
+          "langs": [
+            "A"
+          ],
+          "illus": [
+            "P"
+          ],
+          "words": 621
+        }
+      ]
+    },
+    {
+      "quire_code": "T",
+      "quire_num": 20,
+      "bifolia": [
+        {
+          "bifolium": "1",
+          "pages_singulion_order": [
+            "f103r",
+            "f103v",
+            "f116r",
+            "f116v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "?",
+            "B"
+          ],
+          "illus": [
+            "S",
+            "T"
+          ],
+          "words": 1522
+        },
+        {
+          "bifolium": "2",
+          "pages_singulion_order": [
+            "f104r",
+            "f104v",
+            "f115r",
+            "f115v"
+          ],
+          "hands": [
+            "3",
+            "@"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "S"
+          ],
+          "words": 1789
+        },
+        {
+          "bifolium": "3",
+          "pages_singulion_order": [
+            "f105r",
+            "f105v",
+            "f114r",
+            "f114v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "S"
+          ],
+          "words": 1603
+        },
+        {
+          "bifolium": "4",
+          "pages_singulion_order": [
+            "f106r",
+            "f106v",
+            "f113r",
+            "f113v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "S"
+          ],
+          "words": 1902
+        },
+        {
+          "bifolium": "5",
+          "pages_singulion_order": [
+            "f107r",
+            "f107v",
+            "f112r",
+            "f112v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "S"
+          ],
+          "words": 1764
+        },
+        {
+          "bifolium": "6",
+          "pages_singulion_order": [
+            "f108r",
+            "f108v",
+            "f111r",
+            "f111v"
+          ],
+          "hands": [
+            "3"
+          ],
+          "langs": [
+            "B"
+          ],
+          "illus": [
+            "S"
+          ],
+          "words": 2258
+        }
+      ]
+    }
+  ]
+}

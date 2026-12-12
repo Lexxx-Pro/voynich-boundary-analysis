@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Third-party corpora (see data/README.md for original download links)
+data/*.txt
+data/*.csv
+!data/README.md
+
+# Local helper script / OS artifacts
+.DS_Store
+Thumbs.db
